@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Fangyu Liu 👋
 
-<!--
-**fangyuliu775-dotcom/fangyuliu775-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Agent Developer | AI Skills Creator
 
-Here are some ideas to get you started:
+Welcome to my GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about exploring AI technologies and building practical AI-powered applications.
+
+I focus on developing AI Agents, creating reusable AI Skills, and designing intelligent workflows.
+
+## 🚀 What I'm Building
+
+- 🤖 **AI Agents** — Building intelligent agents for real-world applications.
+- 🧩 **AI Skills** — Creating reusable skills and capabilities for AI assistants.
+- ⚙️ **AI Workflows** — Exploring automation and intelligent workflow design.
+- 💻 **AI Projects** — Turning ideas into practical applications.
+
+## 🛠️ Areas of Interest
+
+- Artificial Intelligence
+- AI Agent Development
+- Prompt Engineering
+- AI Skills & Tools
+- Workflow Automation
+- Python & API Integration
+
+## 📂 Featured Projects
+
+My projects and experiments will be published here as I continue building.
+
+## 🌱 Currently Learning
+
+Exploring new possibilities in AI Agents, intelligent automation, and AI-powered development.
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
